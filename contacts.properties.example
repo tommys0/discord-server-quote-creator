@@ -1,0 +1,7 @@
+# Discord contacts for quote attribution
+# Format: Name=DiscordUserID
+# Copy this file to contacts.properties and add your contacts
+#
+# Example:
+# John Doe=123456789012345678
+# Jane Smith=987654321098765432
